@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-grep",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Substring search across every conversation in a workspace, Chinese included: the built-in tokenizer only matches whole tokens, this matches any fragment. · 在对话正文里做真正的子串搜索（中文片段也能命中）。",
   "type": "module",
   "license": "MIT",
@@ -29,7 +29,7 @@
   ],
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.2-rc.1 <0.3.0"
+    "dsh": "^0.4.0-rc.2"
   },
   "exports": {
     ".": "./index.js",
